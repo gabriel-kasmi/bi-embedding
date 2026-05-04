@@ -1,0 +1,56 @@
+/* iframe.css */
+
+/* Base styles for the embed container */
+.embed-container {
+  width: 90%;
+  max-width: 1200px;
+  height: 0;
+  padding-bottom: 56.25%; /* Maintain 16:9 aspect ratio */
+  position: relative;
+  border-radius: 16px; /* More pronounced rounded corners */
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18); /* Deeper, more modern shadow */
+  overflow: hidden;
+  margin: 2rem auto; /* Reduced vertical margin */
+  padding-top: 1.5rem; /* Added top padding */
+  padding-left: 1.5rem; /* Added left padding */
+  padding-right: 1.5rem; /* Added right padding */
+  background-color: #fff; /* Clean white background for the container */
+  transition: box-shadow 0.3s ease-in-out; /* Smooth shadow transition on hover */
+}
+
+.embed-container:hover {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2); /* Slightly elevate shadow on hover */
+}
+
+/* Styles for the embedded iframe */
+.embed-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none; /* Remove default iframe border */
+}
+
+/* Styles for the loading message */
+.loading-message {
+  font-size: 1.4rem; /* Slightly larger loading text */
+  color: #555; /* Darker, more readable text */
+  font-style: italic;
+  opacity: 0.8; /* Slightly faded for subtlety */
+  letter-spacing: 0.5px; /* Improved readability */
+  margin: 2rem 0;
+}
+
+/* Optional: Add a subtle background gradient to the loading message area */
+.embed-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.95));
+  pointer-events: none; /* Allow clicks to pass through to the iframe once loaded */
+  border-radius: 16px; /* Match container border-radius */
+}

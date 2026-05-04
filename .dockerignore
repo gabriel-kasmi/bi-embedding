@@ -1,0 +1,21 @@
+# Docker ignore patterns
+**/.git
+**/.gitignore
+**/node_modules
+**/dist
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.db
+**/*.db
+**/*.sqlite
+.env
+.env.local
+.vscode
+.idea
+.DS_Store
+Makefile
+README.md
+.pids

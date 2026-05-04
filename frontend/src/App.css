@@ -1,0 +1,224 @@
+/* src/App.css */
+
+.App {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e3f2fd; /* Light blue background */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center items horizontally */
+  justify-content: center; /* Center items vertically */
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.App-header {
+  background-color: #ffffff; /* White header */
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+  margin-bottom: 2rem;
+  width: 100%; /* Take full width */
+  max-width: 800px; /* Limit maximum width */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center items horizontally within the header */
+}
+
+/* Home Component Styles */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center items horizontally */
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 800px;
+}
+
+.home-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.home-logo {
+  height: auto;
+  max-height: 200px;
+}
+
+.home-right {
+  font-size: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-right h1 {
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.home-right p {
+  color: #666;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.logout-button {
+  font-size: 0.9rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #1976d2; 
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+  margin-top: 0.5rem;
+}
+
+.logout-button:hover {
+  background-color: #4a4c50; 
+  transform: scale(1.05);
+} 
+
+.home-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-button-link {
+  margin-bottom: 0.5rem;
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+}
+
+.nav-button-link button {
+  max-width: 350px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  text-decoration: none;
+}
+
+/* Button Styles */
+button {
+  background-color: #1976d2; /* Dark blue background for buttons */
+  color: white;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+  margin: 0.5rem;
+  display: block; /* Make buttons take full width of their container */
+  width: 100%; /* Ensure they are full width */
+  max-width: 100px; /* Limit button width */
+  text-decoration: none; /* Remove underline from button text */
+}
+
+button:hover {
+  background-color: #0d47a1;
+  transform: scale(1.03);
+}
+
+/* Page Wrapper Styles */
+.page-wrapper {
+  margin-top: 2rem;
+  padding: 2rem;
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center content within the page wrapper */
+}
+
+.page-wrapper button {
+  margin-top: 1.5rem;
+  display: inline-block;
+  width: auto;
+  max-width: none;
+}
+
+.go-back-button {
+  margin-top: 2rem;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.auth-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+.auth-logo {
+  max-width: 80px;
+  margin-bottom: 0.5rem;
+}
+
+.auth-card h1 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.auth-card input {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.auth-card button {
+  max-width: none;
+  margin: 0;
+  padding: 0.7rem;
+}
+
+.auth-error {
+  color: #d32f2f;
+  background: #fdecea;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.auth-card p {
+  margin-top: 0.8rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.auth-card a {
+  color: #1976d2;
+}
